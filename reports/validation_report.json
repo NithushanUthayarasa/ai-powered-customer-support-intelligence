@@ -1,0 +1,274 @@
+{
+  "generated_at_utc": "2026-12-04T04:40:53.200891+00:00",
+  "dataset_path": "data\\raw\\synthetic_support_tickets_v5.csv",
+  "sha256": "446159F161CA7154CFCFFAC5B6F10E4AE2ADDB68B6283390CB99DEFD73184ABA",
+  "validation": {
+    "dimensions": {
+      "rows": 5000,
+      "columns": 6,
+      "expected_rows": 5000,
+      "matches_expected_rows": true
+    },
+    "schema": {
+      "actual_columns": [
+        "ticket_id",
+        "ticket_text",
+        "intent",
+        "sentiment",
+        "priority",
+        "department"
+      ],
+      "expected_columns": [
+        "ticket_id",
+        "ticket_text",
+        "intent",
+        "sentiment",
+        "priority",
+        "department"
+      ],
+      "missing_columns": [],
+      "unexpected_columns": [],
+      "exact_order_match": true
+    },
+    "dtypes": {
+      "ticket_id": "object",
+      "ticket_text": "object",
+      "intent": "object",
+      "sentiment": "object",
+      "priority": "object",
+      "department": "object"
+    },
+    "missing_values": {
+      "ticket_id": 0,
+      "ticket_text": 0,
+      "intent": 0,
+      "sentiment": 0,
+      "priority": 0,
+      "department": 0
+    },
+    "whitespace_only_values": {
+      "ticket_id": 0,
+      "ticket_text": 0,
+      "intent": 0,
+      "sentiment": 0,
+      "priority": 0,
+      "department": 0
+    },
+    "duplicates": {
+      "duplicate_rows": 0,
+      "duplicate_ticket_ids": 0,
+      "duplicate_ticket_texts": 0
+    },
+    "target_labels": {
+      "intent": {
+        "present": true,
+        "unique_count": 5,
+        "observed_labels": [
+          "Account",
+          "Billing",
+          "General",
+          "Service",
+          "Technical"
+        ],
+        "invalid_labels": [],
+        "missing_or_blank_count": 0
+      },
+      "sentiment": {
+        "present": true,
+        "unique_count": 3,
+        "observed_labels": [
+          "Negative",
+          "Neutral",
+          "Positive"
+        ],
+        "invalid_labels": [],
+        "missing_or_blank_count": 0
+      },
+      "priority": {
+        "present": true,
+        "unique_count": 4,
+        "observed_labels": [
+          "Critical",
+          "High",
+          "Low",
+          "Medium"
+        ],
+        "invalid_labels": [],
+        "missing_or_blank_count": 0
+      },
+      "department": {
+        "present": true,
+        "unique_count": 5,
+        "observed_labels": [
+          "Account Support",
+          "Customer Service",
+          "Finance",
+          "General Support",
+          "Technical Support"
+        ],
+        "invalid_labels": [],
+        "missing_or_blank_count": 0
+      }
+    },
+    "department_intent_consistency": {
+      "available": true,
+      "department_to_intents": {
+        "Account Support": [
+          "Account"
+        ],
+        "Customer Service": [
+          "Service"
+        ],
+        "Finance": [
+          "Billing"
+        ],
+        "General Support": [
+          "General"
+        ],
+        "Technical Support": [
+          "Technical"
+        ]
+      },
+      "intent_to_departments": {
+        "Account": [
+          "Account Support"
+        ],
+        "Billing": [
+          "Finance"
+        ],
+        "General": [
+          "General Support"
+        ],
+        "Service": [
+          "Customer Service"
+        ],
+        "Technical": [
+          "Technical Support"
+        ]
+      },
+      "ambiguous_intents": {},
+      "unexpected_pairs": [],
+      "crosstab": {
+        "Account Support": {
+          "Account": 1000
+        },
+        "Customer Service": {
+          "Service": 950
+        },
+        "Finance": {
+          "Billing": 1050
+        },
+        "General Support": {
+          "General": 900
+        },
+        "Technical Support": {
+          "Technical": 1100
+        }
+      },
+      "is_consistent": true
+    },
+    "class_distributions": {
+      "intent": {
+        "Technical": {
+          "count": 1100,
+          "percentage": 22.0
+        },
+        "Billing": {
+          "count": 1050,
+          "percentage": 21.0
+        },
+        "Account": {
+          "count": 1000,
+          "percentage": 20.0
+        },
+        "Service": {
+          "count": 950,
+          "percentage": 19.0
+        },
+        "General": {
+          "count": 900,
+          "percentage": 18.0
+        }
+      },
+      "sentiment": {
+        "Neutral": {
+          "count": 1780,
+          "percentage": 35.6
+        },
+        "Negative": {
+          "count": 1653,
+          "percentage": 33.06
+        },
+        "Positive": {
+          "count": 1567,
+          "percentage": 31.34
+        }
+      },
+      "priority": {
+        "Medium": {
+          "count": 1750,
+          "percentage": 35.0
+        },
+        "Low": {
+          "count": 1300,
+          "percentage": 26.0
+        },
+        "High": {
+          "count": 1200,
+          "percentage": 24.0
+        },
+        "Critical": {
+          "count": 750,
+          "percentage": 15.0
+        }
+      },
+      "department": {
+        "Technical Support": {
+          "count": 1100,
+          "percentage": 22.0
+        },
+        "Finance": {
+          "count": 1050,
+          "percentage": 21.0
+        },
+        "Account Support": {
+          "count": 1000,
+          "percentage": 20.0
+        },
+        "Customer Service": {
+          "count": 950,
+          "percentage": 19.0
+        },
+        "General Support": {
+          "count": 900,
+          "percentage": 18.0
+        }
+      }
+    },
+    "text_length_stats": {
+      "available": true,
+      "char_length": {
+        "count": 5000,
+        "min": 36,
+        "p25": 182.0,
+        "median": 228.0,
+        "mean": 220.93,
+        "p75": 266.0,
+        "max": 412,
+        "std": 66.85
+      },
+      "word_count": {
+        "count": 5000,
+        "min": 6,
+        "p25": 29.0,
+        "median": 37.0,
+        "mean": 35.66,
+        "p75": 43.0,
+        "max": 66,
+        "std": 10.79
+      }
+    },
+    "issues": [],
+    "passed": true
+  }
+}

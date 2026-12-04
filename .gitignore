@@ -24,8 +24,5 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Data & generated reports (keep raw CSVs and generated outputs out of Git)
+# Raw dataset (keep large raw CSVs out of Git)
 data/raw/*.csv
-reports/*.json
-reports/*.txt
-reports/*.md
