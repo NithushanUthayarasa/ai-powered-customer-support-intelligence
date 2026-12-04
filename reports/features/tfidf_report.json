@@ -1,0 +1,57 @@
+{
+  "generated_at_utc": "2026-12-04T07:20:22.339947+00:00",
+  "config": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 20000,
+    "sublinear_tf": true
+  },
+  "vocabulary_size": 8631,
+  "vectorizer_path": "models\\vectorizers\\tfidf_vectorizer.joblib",
+  "vectorizer_sha256": "4C8DD901B4FC911A76AAC1F0A2FB1D8055DFBEF766613FAF64A5B432BDB5B6F8",
+  "vocab_and_idf_unchanged": true,
+  "reload_verified": true,
+  "splits": {
+    "train": {
+      "path": "data\\processed\\train.csv",
+      "sha256": "5A487F1C67D9C5F36DDC338778DB07ECF99B97E024A921A4F17FE13A49055006"
+    },
+    "validation": {
+      "path": "data\\processed\\validation.csv",
+      "sha256": "CFA051D170A6B5B0593CECD90C0BECA4E6D94FE9AD4C32A2BBFF1BBEB7E4650B"
+    },
+    "test": {
+      "path": "data\\processed\\test.csv",
+      "sha256": "29E92C6951703E5E2CC737314B8322BE5CBB7D61225454E04072E9B3A62919FB"
+    }
+  },
+  "matrices": {
+    "train": {
+      "split": "train",
+      "rows": 3500,
+      "features": 8631,
+      "non_zero_entries": 231790,
+      "density_pct": 0.7673,
+      "all_finite": true
+    },
+    "validation": {
+      "split": "validation",
+      "rows": 750,
+      "features": 8631,
+      "non_zero_entries": 47958,
+      "density_pct": 0.7409,
+      "all_finite": true
+    },
+    "test": {
+      "split": "test",
+      "rows": 750,
+      "features": 8631,
+      "non_zero_entries": 48630,
+      "density_pct": 0.7512,
+      "all_finite": true
+    }
+  }
+}
