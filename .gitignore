@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Testing & tooling
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data & generated reports (keep raw CSVs and generated outputs out of Git)
+data/raw/*.csv
+reports/*.json
+reports/*.txt
+reports/*.md
