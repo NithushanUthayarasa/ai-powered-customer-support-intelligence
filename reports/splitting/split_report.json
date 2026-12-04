@@ -1,0 +1,396 @@
+{
+  "generated_at_utc": "2026-12-04T06:24:15.639307+00:00",
+  "source_dataset": "data\\raw\\synthetic_support_tickets_v5.csv",
+  "source_sha256_before": "446159F161CA7154CFCFFAC5B6F10E4AE2ADDB68B6283390CB99DEFD73184ABA",
+  "source_sha256_after": "446159F161CA7154CFCFFAC5B6F10E4AE2ADDB68B6283390CB99DEFD73184ABA",
+  "config": {
+    "seed": 42,
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "stratify_columns": [
+      "intent",
+      "sentiment",
+      "priority"
+    ]
+  },
+  "outputs": {
+    "train": {
+      "path": "data\\processed\\train.csv",
+      "sha256": "5A487F1C67D9C5F36DDC338778DB07ECF99B97E024A921A4F17FE13A49055006"
+    },
+    "validation": {
+      "path": "data\\processed\\validation.csv",
+      "sha256": "CFA051D170A6B5B0593CECD90C0BECA4E6D94FE9AD4C32A2BBFF1BBEB7E4650B"
+    },
+    "test": {
+      "path": "data\\processed\\test.csv",
+      "sha256": "29E92C6951703E5E2CC737314B8322BE5CBB7D61225454E04072E9B3A62919FB"
+    }
+  },
+  "verification": {
+    "total_source_rows": 5000,
+    "split_sizes": {
+      "train": 3500,
+      "validation": 750,
+      "test": 750
+    },
+    "joint_label_strata_count": 60,
+    "max_joint_stratum_pct_deviation": {
+      "train": 0.0143,
+      "validation": 0.1,
+      "test": 0.1
+    },
+    "overlaps": {
+      "ticket_id": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "exact_text": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "normalized_text": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "cross_split_tfidf_similarity": {
+      "train_vs_validation": {
+        "max_cosine_similarity": 0.7367,
+        "pairs_ge_0_80": 0,
+        "pairs_ge_0_85": 0,
+        "pairs_ge_0_90": 0
+      },
+      "train_vs_test": {
+        "max_cosine_similarity": 0.7391,
+        "pairs_ge_0_80": 0,
+        "pairs_ge_0_85": 0,
+        "pairs_ge_0_90": 0
+      },
+      "validation_vs_test": {
+        "max_cosine_similarity": 0.7354,
+        "pairs_ge_0_80": 0,
+        "pairs_ge_0_85": 0,
+        "pairs_ge_0_90": 0
+      }
+    },
+    "target_distributions": {
+      "intent": {
+        "full": {
+          "Account": {
+            "count": 1000,
+            "percentage": 20.0
+          },
+          "Billing": {
+            "count": 1050,
+            "percentage": 21.0
+          },
+          "General": {
+            "count": 900,
+            "percentage": 18.0
+          },
+          "Service": {
+            "count": 950,
+            "percentage": 19.0
+          },
+          "Technical": {
+            "count": 1100,
+            "percentage": 22.0
+          }
+        },
+        "train": {
+          "Account": {
+            "count": 700,
+            "percentage": 20.0
+          },
+          "Billing": {
+            "count": 736,
+            "percentage": 21.03
+          },
+          "General": {
+            "count": 630,
+            "percentage": 18.0
+          },
+          "Service": {
+            "count": 665,
+            "percentage": 19.0
+          },
+          "Technical": {
+            "count": 769,
+            "percentage": 21.97
+          }
+        },
+        "validation": {
+          "Account": {
+            "count": 151,
+            "percentage": 20.13
+          },
+          "Billing": {
+            "count": 159,
+            "percentage": 21.2
+          },
+          "General": {
+            "count": 135,
+            "percentage": 18.0
+          },
+          "Service": {
+            "count": 141,
+            "percentage": 18.8
+          },
+          "Technical": {
+            "count": 164,
+            "percentage": 21.87
+          }
+        },
+        "test": {
+          "Account": {
+            "count": 149,
+            "percentage": 19.87
+          },
+          "Billing": {
+            "count": 155,
+            "percentage": 20.67
+          },
+          "General": {
+            "count": 135,
+            "percentage": 18.0
+          },
+          "Service": {
+            "count": 144,
+            "percentage": 19.2
+          },
+          "Technical": {
+            "count": 167,
+            "percentage": 22.27
+          }
+        }
+      },
+      "sentiment": {
+        "full": {
+          "Negative": {
+            "count": 1653,
+            "percentage": 33.06
+          },
+          "Neutral": {
+            "count": 1780,
+            "percentage": 35.6
+          },
+          "Positive": {
+            "count": 1567,
+            "percentage": 31.34
+          }
+        },
+        "train": {
+          "Negative": {
+            "count": 1158,
+            "percentage": 33.09
+          },
+          "Neutral": {
+            "count": 1245,
+            "percentage": 35.57
+          },
+          "Positive": {
+            "count": 1097,
+            "percentage": 31.34
+          }
+        },
+        "validation": {
+          "Negative": {
+            "count": 248,
+            "percentage": 33.07
+          },
+          "Neutral": {
+            "count": 268,
+            "percentage": 35.73
+          },
+          "Positive": {
+            "count": 234,
+            "percentage": 31.2
+          }
+        },
+        "test": {
+          "Negative": {
+            "count": 247,
+            "percentage": 32.93
+          },
+          "Neutral": {
+            "count": 267,
+            "percentage": 35.6
+          },
+          "Positive": {
+            "count": 236,
+            "percentage": 31.47
+          }
+        }
+      },
+      "priority": {
+        "full": {
+          "Critical": {
+            "count": 750,
+            "percentage": 15.0
+          },
+          "High": {
+            "count": 1200,
+            "percentage": 24.0
+          },
+          "Low": {
+            "count": 1300,
+            "percentage": 26.0
+          },
+          "Medium": {
+            "count": 1750,
+            "percentage": 35.0
+          }
+        },
+        "train": {
+          "Critical": {
+            "count": 525,
+            "percentage": 15.0
+          },
+          "High": {
+            "count": 841,
+            "percentage": 24.03
+          },
+          "Low": {
+            "count": 909,
+            "percentage": 25.97
+          },
+          "Medium": {
+            "count": 1225,
+            "percentage": 35.0
+          }
+        },
+        "validation": {
+          "Critical": {
+            "count": 113,
+            "percentage": 15.07
+          },
+          "High": {
+            "count": 181,
+            "percentage": 24.13
+          },
+          "Low": {
+            "count": 194,
+            "percentage": 25.87
+          },
+          "Medium": {
+            "count": 262,
+            "percentage": 34.93
+          }
+        },
+        "test": {
+          "Critical": {
+            "count": 112,
+            "percentage": 14.93
+          },
+          "High": {
+            "count": 178,
+            "percentage": 23.73
+          },
+          "Low": {
+            "count": 197,
+            "percentage": 26.27
+          },
+          "Medium": {
+            "count": 263,
+            "percentage": 35.07
+          }
+        }
+      },
+      "department": {
+        "full": {
+          "Account Support": {
+            "count": 1000,
+            "percentage": 20.0
+          },
+          "Customer Service": {
+            "count": 950,
+            "percentage": 19.0
+          },
+          "Finance": {
+            "count": 1050,
+            "percentage": 21.0
+          },
+          "General Support": {
+            "count": 900,
+            "percentage": 18.0
+          },
+          "Technical Support": {
+            "count": 1100,
+            "percentage": 22.0
+          }
+        },
+        "train": {
+          "Account Support": {
+            "count": 700,
+            "percentage": 20.0
+          },
+          "Customer Service": {
+            "count": 665,
+            "percentage": 19.0
+          },
+          "Finance": {
+            "count": 736,
+            "percentage": 21.03
+          },
+          "General Support": {
+            "count": 630,
+            "percentage": 18.0
+          },
+          "Technical Support": {
+            "count": 769,
+            "percentage": 21.97
+          }
+        },
+        "validation": {
+          "Account Support": {
+            "count": 151,
+            "percentage": 20.13
+          },
+          "Customer Service": {
+            "count": 141,
+            "percentage": 18.8
+          },
+          "Finance": {
+            "count": 159,
+            "percentage": 21.2
+          },
+          "General Support": {
+            "count": 135,
+            "percentage": 18.0
+          },
+          "Technical Support": {
+            "count": 164,
+            "percentage": 21.87
+          }
+        },
+        "test": {
+          "Account Support": {
+            "count": 149,
+            "percentage": 19.87
+          },
+          "Customer Service": {
+            "count": 144,
+            "percentage": 19.2
+          },
+          "Finance": {
+            "count": 155,
+            "percentage": 20.67
+          },
+          "General Support": {
+            "count": 135,
+            "percentage": 18.0
+          },
+          "Technical Support": {
+            "count": 167,
+            "percentage": 22.27
+          }
+        }
+      }
+    }
+  }
+}

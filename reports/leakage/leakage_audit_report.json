@@ -1,0 +1,393 @@
+{
+  "generated_at_utc": "2026-12-04T06:13:07.578712+00:00",
+  "dataset_path": "data\\raw\\synthetic_support_tickets_v5.csv",
+  "sha256_before": "446159F161CA7154CFCFFAC5B6F10E4AE2ADDB68B6283390CB99DEFD73184ABA",
+  "sha256_after": "446159F161CA7154CFCFFAC5B6F10E4AE2ADDB68B6283390CB99DEFD73184ABA",
+  "total_records": 5000,
+  "duplicates": {
+    "exact_duplicate_texts": 0,
+    "case_insensitive_duplicate_texts": 0
+  },
+  "similarity_summary": {
+    "max_off_diag": 0.7396,
+    "p99_9_off_diag": 0.5286,
+    "p99_off_diag": 0.2183,
+    "mean_off_diag": 0.0272
+  },
+  "repeated_structures": {
+    "top_4grams": [
+      {
+        "phrase": "hoping your team can",
+        "count": 509
+      },
+      {
+        "phrase": "across our franchise stores",
+        "count": 261
+      },
+      {
+        "phrase": "on our logistics console",
+        "count": 251
+      },
+      {
+        "phrase": "on our online storefront",
+        "count": 240
+      },
+      {
+        "phrase": "for our warehouse hub",
+        "count": 240
+      },
+      {
+        "phrase": "for our clinic portal",
+        "count": 240
+      },
+      {
+        "phrase": "need assistance for our",
+        "count": 239
+      },
+      {
+        "phrase": "across our agency dashboard",
+        "count": 238
+      },
+      {
+        "phrase": "in our fitness club",
+        "count": 236
+      },
+      {
+        "phrase": "our fitness club system",
+        "count": 236
+      },
+      {
+        "phrase": "in our booking system",
+        "count": 235
+      },
+      {
+        "phrase": "for our remote team",
+        "count": 232
+      },
+      {
+        "phrase": "for our branch office",
+        "count": 229
+      },
+      {
+        "phrase": "at our pharmacy counter",
+        "count": 225
+      },
+      {
+        "phrase": "in our studio account",
+        "count": 224
+      }
+    ],
+    "top_5grams": [
+      {
+        "phrase": "in our fitness club system",
+        "count": 236
+      },
+      {
+        "phrase": "for the past three days",
+        "count": 183
+      },
+      {
+        "phrase": "over the past two hours",
+        "count": 167
+      },
+      {
+        "phrase": "have our reference details ready",
+        "count": 153
+      },
+      {
+        "phrase": "reference details ready if needed",
+        "count": 153
+      },
+      {
+        "phrase": "we have our reference details",
+        "count": 153
+      },
+      {
+        "phrase": "our reference details ready if",
+        "count": 153
+      },
+      {
+        "phrase": "saved the confirmation timestamps on",
+        "count": 141
+      },
+      {
+        "phrase": "confirmation timestamps on our side",
+        "count": 141
+      },
+      {
+        "phrase": "the confirmation timestamps on our",
+        "count": 141
+      },
+      {
+        "phrase": "we saved the confirmation timestamps",
+        "count": 141
+      },
+      {
+        "phrase": "though this error is really",
+        "count": 137
+      },
+      {
+        "phrase": "how busy support can be",
+        "count": 137
+      },
+      {
+        "phrase": "busy support can be though",
+        "count": 137
+      },
+      {
+        "phrase": "this error is really disappointing",
+        "count": 137
+      }
+    ]
+  },
+  "threshold_analyses": [
+    {
+      "threshold": 0.8,
+      "similar_pairs": 0,
+      "tickets_with_at_least_one_neighbor": 0,
+      "pct_tickets_with_neighbor": 0.0,
+      "total_connected_components": 5000,
+      "multi_ticket_groups": 0,
+      "isolated_tickets": 5000,
+      "largest_group_size": 1,
+      "multi_group_size_stats": {
+        "min": 0,
+        "median": 0.0,
+        "mean": 0.0,
+        "p90": 0.0,
+        "max": 0
+      },
+      "size_buckets": {
+        "size_1_isolated": 5000,
+        "size_2": 0,
+        "size_3_to_5": 0,
+        "size_6_to_20": 0,
+        "size_21_plus": 0
+      },
+      "within_multi_group_label_purity": {
+        "intent": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        },
+        "sentiment": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        },
+        "priority": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        },
+        "department": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        }
+      },
+      "cross_label_similar_pairs": {
+        "different_intent": 0,
+        "different_sentiment": 0,
+        "different_priority": 0
+      },
+      "stratified_group_5fold_feasibility": {
+        "n_splits": 5,
+        "fold_sizes": [
+          999,
+          1001,
+          1001,
+          1000,
+          999
+        ],
+        "max_class_pct_deviation": {
+          "intent": 0.082,
+          "sentiment": 0.04,
+          "priority": 0.085
+        }
+      }
+    },
+    {
+      "threshold": 0.85,
+      "similar_pairs": 0,
+      "tickets_with_at_least_one_neighbor": 0,
+      "pct_tickets_with_neighbor": 0.0,
+      "total_connected_components": 5000,
+      "multi_ticket_groups": 0,
+      "isolated_tickets": 5000,
+      "largest_group_size": 1,
+      "multi_group_size_stats": {
+        "min": 0,
+        "median": 0.0,
+        "mean": 0.0,
+        "p90": 0.0,
+        "max": 0
+      },
+      "size_buckets": {
+        "size_1_isolated": 5000,
+        "size_2": 0,
+        "size_3_to_5": 0,
+        "size_6_to_20": 0,
+        "size_21_plus": 0
+      },
+      "within_multi_group_label_purity": {
+        "intent": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        },
+        "sentiment": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        },
+        "priority": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        },
+        "department": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        }
+      },
+      "cross_label_similar_pairs": {
+        "different_intent": 0,
+        "different_sentiment": 0,
+        "different_priority": 0
+      },
+      "stratified_group_5fold_feasibility": {
+        "n_splits": 5,
+        "fold_sizes": [
+          999,
+          1001,
+          1001,
+          1000,
+          999
+        ],
+        "max_class_pct_deviation": {
+          "intent": 0.082,
+          "sentiment": 0.04,
+          "priority": 0.085
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "similar_pairs": 0,
+      "tickets_with_at_least_one_neighbor": 0,
+      "pct_tickets_with_neighbor": 0.0,
+      "total_connected_components": 5000,
+      "multi_ticket_groups": 0,
+      "isolated_tickets": 5000,
+      "largest_group_size": 1,
+      "multi_group_size_stats": {
+        "min": 0,
+        "median": 0.0,
+        "mean": 0.0,
+        "p90": 0.0,
+        "max": 0
+      },
+      "size_buckets": {
+        "size_1_isolated": 5000,
+        "size_2": 0,
+        "size_3_to_5": 0,
+        "size_6_to_20": 0,
+        "size_21_plus": 0
+      },
+      "within_multi_group_label_purity": {
+        "intent": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        },
+        "sentiment": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        },
+        "priority": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        },
+        "department": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        }
+      },
+      "cross_label_similar_pairs": {
+        "different_intent": 0,
+        "different_sentiment": 0,
+        "different_priority": 0
+      },
+      "stratified_group_5fold_feasibility": {
+        "n_splits": 5,
+        "fold_sizes": [
+          999,
+          1001,
+          1001,
+          1000,
+          999
+        ],
+        "max_class_pct_deviation": {
+          "intent": 0.082,
+          "sentiment": 0.04,
+          "priority": 0.085
+        }
+      }
+    },
+    {
+      "threshold": 0.95,
+      "similar_pairs": 0,
+      "tickets_with_at_least_one_neighbor": 0,
+      "pct_tickets_with_neighbor": 0.0,
+      "total_connected_components": 5000,
+      "multi_ticket_groups": 0,
+      "isolated_tickets": 5000,
+      "largest_group_size": 1,
+      "multi_group_size_stats": {
+        "min": 0,
+        "median": 0.0,
+        "mean": 0.0,
+        "p90": 0.0,
+        "max": 0
+      },
+      "size_buckets": {
+        "size_1_isolated": 5000,
+        "size_2": 0,
+        "size_3_to_5": 0,
+        "size_6_to_20": 0,
+        "size_21_plus": 0
+      },
+      "within_multi_group_label_purity": {
+        "intent": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        },
+        "sentiment": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        },
+        "priority": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        },
+        "department": {
+          "single_label_groups": 0,
+          "mixed_label_groups": 0
+        }
+      },
+      "cross_label_similar_pairs": {
+        "different_intent": 0,
+        "different_sentiment": 0,
+        "different_priority": 0
+      },
+      "stratified_group_5fold_feasibility": {
+        "n_splits": 5,
+        "fold_sizes": [
+          999,
+          1001,
+          1001,
+          1000,
+          999
+        ],
+        "max_class_pct_deviation": {
+          "intent": 0.082,
+          "sentiment": 0.04,
+          "priority": 0.085
+        }
+      }
+    }
+  ]
+}
